@@ -1,0 +1,1576 @@
+{
+  "config": {
+    "argv": [
+      "/opt/hostedtoolcache/node/26.13.1/x64/bin/node",
+      "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "(^|\\s)(TC01|TC02|TC03|TC04|TC05|TC06|TC07|TC08|TC09|TC10|TC11|TC12|TC13|TC14|TC15|TC16|TC17|TC18|TC20)(\\s|$)"
+    ],
+    "configFile": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/playwright.config.ts",
+    "rootDir": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/robinhood126937/playwright-e2e-dashboard/commit/53da5524ae547a96cc9c821d3f2564aa424aa8ee",
+        "commitHash": "53da5524ae547a96cc9c821d3f2564aa424aa8ee",
+        "buildHref": "https://github.com/robinhood126937/playwright-e2e-dashboard/actions/runs/45097973899"
+      },
+      "gitCommit": {
+        "shortHash": "53da552",
+        "hash": "53da5524ae547a96cc9c821d3f2564aa424aa8ee",
+        "subject": "Update owner references for repository transfer to robinhood126937",
+        "body": "Update owner references for repository transfer to robinhood126937\n",
+        "author": {
+          "name": "robinhood126937",
+          "email": "robinhood126937@gmail.com",
+          "time": 1794040528000
+        },
+        "committer": {
+          "name": "robinhood126937",
+          "email": "robinhood126937@gmail.com",
+          "time": 1794040528000
+        },
+        "branch": "main"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/robinhood126937/playwright-e2e-dashboard/commit/53da5524ae547a96cc9c821d3f2564aa424aa8ee",
+            "commitHash": "53da5524ae547a96cc9c821d3f2564aa424aa8ee",
+            "buildHref": "https://github.com/robinhood126937/playwright-e2e-dashboard/actions/runs/45097973899"
+          },
+          "gitCommit": {
+            "shortHash": "53da552",
+            "hash": "53da5524ae547a96cc9c821d3f2564aa424aa8ee",
+            "subject": "Update owner references for repository transfer to robinhood126937",
+            "body": "Update owner references for repository transfer to robinhood126937\n",
+            "author": {
+              "name": "robinhood126937",
+              "email": "robinhood126937@gmail.com",
+              "time": 1794040528000
+            },
+            "committer": {
+              "name": "robinhood126937",
+              "email": "robinhood126937@gmail.com",
+              "time": 1794040528000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "01-home.spec.ts",
+      "file": "01-home.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Home",
+          "file": "01-home.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC01 Home page loads",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1444,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open the home page",
+                          "duration": 1158
+                        },
+                        {
+                          "title": "Navigation, search, sorting and filters are usable; products are listed",
+                          "duration": 30
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:09.032Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c4396361884a96dbe527-29134c1b8e5f013f312d",
+              "file": "01-home.spec.ts",
+              "line": 6,
+              "column": 7
+            },
+            {
+              "title": "TC02 Return to the home page from a product page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "position = 1 (default)"
+                    },
+                    {
+                      "type": "product",
+                      "description": "Combination Pliers"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1949,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open the home page and click product #1",
+                          "duration": 1246
+                        },
+                        {
+                          "title": "Click \"Home\" in the navigation bar",
+                          "duration": 95
+                        },
+                        {
+                          "title": "Back on the home page: product grid and filters are shown again",
+                          "duration": 369
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:10.568Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "position = 1 (default)"
+                        },
+                        {
+                          "type": "product",
+                          "description": "Combination Pliers"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c4396361884a96dbe527-5791a0265f4fc32772f2",
+              "file": "01-home.spec.ts",
+              "line": 20,
+              "column": 7
+            },
+            {
+              "title": "TC03 Browse a category",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "category = \"Hand Tools\" (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1667,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open Categories > Hand Tools",
+                          "duration": 1106
+                        },
+                        {
+                          "title": "Category title and its products are shown",
+                          "duration": 402
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:12.527Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "category = \"Hand Tools\" (default)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c4396361884a96dbe527-ac5643ac60809f1bf890",
+              "file": "01-home.spec.ts",
+              "line": 41,
+              "column": 7
+            },
+            {
+              "title": "TC17 Page text and images",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "slow",
+                      "location": {
+                        "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/01-home.spec.ts",
+                        "line": 59,
+                        "column": 10
+                      }
+                    },
+                    {
+                      "type": "product",
+                      "description": "Combination Pliers"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1739,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open the home page",
+                          "duration": 1055
+                        },
+                        {
+                          "title": "Home page: logo, navigation, sidebar headings, search button and product images",
+                          "duration": 80
+                        },
+                        {
+                          "title": "Open the first product: the related products heading",
+                          "duration": 401
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:14.204Z",
+                      "annotations": [
+                        {
+                          "type": "slow",
+                          "location": {
+                            "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/01-home.spec.ts",
+                            "line": 59,
+                            "column": 10
+                          }
+                        },
+                        {
+                          "type": "product",
+                          "description": "Combination Pliers"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c4396361884a96dbe527-e73c62823dea6f6a8164",
+              "file": "01-home.spec.ts",
+              "line": 57,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02-search.spec.ts",
+      "file": "02-search.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Search",
+          "file": "02-search.spec.ts",
+          "line": 23,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC04 Search by keyword",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "keyword = \"hammer\" (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1605,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Search for \"hammer\"",
+                          "duration": 1369
+                        },
+                        {
+                          "title": "The search term is shown and every result name contains \"hammer\"",
+                          "duration": 27
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:15.958Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "keyword = \"hammer\" (default)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dcea8af15a48fefe4e67-39fe02b6f4c2a7a98929",
+              "file": "02-search.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "TC05 Find a specific product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "product = \"Claw Hammer\" (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1563,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Search for \"Claw Hammer\"",
+                          "duration": 1332
+                        },
+                        {
+                          "title": "The product is in the results with a price",
+                          "duration": 28
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:17.581Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "product = \"Claw Hammer\" (default)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dcea8af15a48fefe4e67-e13b5d48181219545c13",
+              "file": "02-search.spec.ts",
+              "line": 42,
+              "column": 7
+            },
+            {
+              "title": "TC06 Search with no results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "keyword = \"NoSuchTool12345\" (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1665,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Search for \"NoSuchTool12345\"",
+                          "duration": 1456
+                        },
+                        {
+                          "title": "A \"no products found\" message is shown and the grid is empty",
+                          "duration": 17
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:19.155Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "keyword = \"NoSuchTool12345\" (default)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dcea8af15a48fefe4e67-f87d0de4115730e2e48f",
+              "file": "02-search.spec.ts",
+              "line": 58,
+              "column": 7
+            },
+            {
+              "title": "TC07 Sort products",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "sort = \"price,asc\" (default)"
+                    },
+                    {
+                      "type": "prices",
+                      "description": "3.55, 3.95, 4.65, 4.92, 5.55, 6.25, 7.23, 7.99, 9.17"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1761,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Choose \"Price (Low - High)\"",
+                          "duration": 1512
+                        },
+                        {
+                          "title": "Products are sorted by price, ascending",
+                          "duration": 18
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:20.828Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "sort = \"price,asc\" (default)"
+                        },
+                        {
+                          "type": "prices",
+                          "description": "3.55, 3.95, 4.65, 4.92, 5.55, 6.25, 7.23, 7.99, 9.17"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dcea8af15a48fefe4e67-c43a4eaf8304a34db29a",
+              "file": "02-search.spec.ts",
+              "line": 73,
+              "column": 7
+            },
+            {
+              "title": "TC08 Product details match the search result",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "keyword = \"hammer\" (default); product = \"Thor Hammer\" (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2017,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Search for \"hammer\" and note the price of \"Thor Hammer\"",
+                          "duration": 1428
+                        },
+                        {
+                          "title": "Open the product: name and price match; quantity and \"Add to cart\" are usable",
+                          "duration": 401
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:22.598Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "keyword = \"hammer\" (default); product = \"Thor Hammer\" (default)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dcea8af15a48fefe4e67-58f43b7350a2ca17db16",
+              "file": "02-search.spec.ts",
+              "line": 99,
+              "column": 7
+            },
+            {
+              "title": "TC20 Filter by price range",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "max = 30 (default)"
+                    },
+                    {
+                      "type": "price range",
+                      "description": "1 - 30"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2571,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Move the upper handle of \"Price Range\" down to 30",
+                          "duration": 2020
+                        },
+                        {
+                          "title": "Every listed product costs between 1 and 30",
+                          "duration": 388
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:24.626Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "max = 30 (default)"
+                        },
+                        {
+                          "type": "price range",
+                          "description": "1 - 30"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dcea8af15a48fefe4e67-a29b0b93b1b6f69133f8",
+              "file": "02-search.spec.ts",
+              "line": 118,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03-account.spec.ts",
+      "file": "03-account.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Account",
+          "file": "03-account.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC09 Sign in with a valid account",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test account",
+                      "description": "Fresh account registered via API for this round (e2e.1795399647253694@example.com)"
+                    },
+                    {
+                      "type": "blocked",
+                      "description": "Cloudflare challenge instead of https://practicesoftwaretesting.com/account"
+                    },
+                    {
+                      "type": "skip",
+                      "description": "Blocked by the site's Cloudflare bot check (common for cloud/CI IP addresses). Not a product failure: the case runs normally from a regular network.",
+                      "location": {
+                        "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/support/botCheck.ts",
+                        "line": 35,
+                        "column": 14
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 11607,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Sign in with the test account",
+                          "duration": 1255
+                        },
+                        {
+                          "title": "\"My account\" is shown and the navigation bar shows the user name",
+                          "duration": 10010,
+                          "error": {
+                            "message": "Error: Test is skipped: Blocked by the site's Cloudflare bot check (common for cloud/CI IP addresses). Not a product failure: the case runs normally from a regular network.",
+                            "stack": "Error: Test is skipped: Blocked by the site's Cloudflare bot check (common for cloud/CI IP addresses). Not a product failure: the case runs normally from a regular network.\n    at BotCheck.waitFor (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/support/botCheck.ts:35:14)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/03-account.spec.ts:14:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/03-account.spec.ts:12:5",
+                            "location": {
+                              "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/support/botCheck.ts",
+                              "column": 14,
+                              "line": 35
+                            },
+                            "snippet": "   at ../src/support/botCheck.ts:35\n\n\u001b[0m \u001b[90m 33 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m         \u001b[90m// eslint-disable-next-line playwright/no-skipped-test -- a confirmed bot check is reported as skipped, never as a pass or a product failure\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 35 |\u001b[39m         test\u001b[33m.\u001b[39mskip(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[33mBOT_CHECK_SKIP_REASON\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 36 |\u001b[39m       }\n \u001b[90m 37 |\u001b[39m       \u001b[36mthrow\u001b[39m error\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m     }\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:27.208Z",
+                      "annotations": [
+                        {
+                          "type": "test account",
+                          "description": "Fresh account registered via API for this round (e2e.1795399647253694@example.com)"
+                        },
+                        {
+                          "type": "blocked",
+                          "description": "Cloudflare challenge instead of https://practicesoftwaretesting.com/account"
+                        },
+                        {
+                          "type": "skip",
+                          "description": "Blocked by the site's Cloudflare bot check (common for cloud/CI IP addresses). Not a product failure: the case runs normally from a regular network.",
+                          "location": {
+                            "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/support/botCheck.ts",
+                            "line": 35,
+                            "column": 14
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "264985d381f77363394a-3517e4007e818f4f65d9",
+              "file": "03-account.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "TC10 Sign in with an unknown account is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1864,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Sign in with an account that does not exist",
+                          "duration": 1401
+                        },
+                        {
+                          "title": "An error is shown and the user stays signed out",
+                          "duration": 322
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:39.476Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "264985d381f77363394a-69544e9f7583417d33e5",
+              "file": "03-account.spec.ts",
+              "line": 20,
+              "column": 7
+            },
+            {
+              "title": "TC15 Sign out",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test account",
+                      "description": "Fresh account registered via API for this round (e2e.1795399647253694@example.com)"
+                    },
+                    {
+                      "type": "blocked",
+                      "description": "Cloudflare challenge instead of https://practicesoftwaretesting.com/"
+                    },
+                    {
+                      "type": "skip",
+                      "description": "Blocked by the site's Cloudflare bot check (common for cloud/CI IP addresses). Not a product failure: the case runs normally from a regular network.",
+                      "location": {
+                        "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/support/botCheck.ts",
+                        "line": 35,
+                        "column": 14
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 12642,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Precondition: signed in (through the API; TC09 covers the sign-in form)",
+                          "duration": 1600
+                        },
+                        {
+                          "title": "User menu > Sign out",
+                          "duration": 651
+                        },
+                        {
+                          "title": "Signed out: \"Sign in\" is back, the user menu is gone and the stored token is cleared",
+                          "duration": 10011,
+                          "error": {
+                            "message": "Error: Test is skipped: Blocked by the site's Cloudflare bot check (common for cloud/CI IP addresses). Not a product failure: the case runs normally from a regular network.",
+                            "stack": "Error: Test is skipped: Blocked by the site's Cloudflare bot check (common for cloud/CI IP addresses). Not a product failure: the case runs normally from a regular network.\n    at BotCheck.waitFor (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/support/botCheck.ts:35:14)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/03-account.spec.ts:51:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/03-account.spec.ts:49:5",
+                            "location": {
+                              "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/support/botCheck.ts",
+                              "column": 14,
+                              "line": 35
+                            },
+                            "snippet": "   at ../src/support/botCheck.ts:35\n\n\u001b[0m \u001b[90m 33 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m         \u001b[90m// eslint-disable-next-line playwright/no-skipped-test -- a confirmed bot check is reported as skipped, never as a pass or a product failure\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 35 |\u001b[39m         test\u001b[33m.\u001b[39mskip(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[33mBOT_CHECK_SKIP_REASON\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 36 |\u001b[39m       }\n \u001b[90m 37 |\u001b[39m       \u001b[36mthrow\u001b[39m error\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m     }\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:41.352Z",
+                      "annotations": [
+                        {
+                          "type": "test account",
+                          "description": "Fresh account registered via API for this round (e2e.1795399647253694@example.com)"
+                        },
+                        {
+                          "type": "blocked",
+                          "description": "Cloudflare challenge instead of https://practicesoftwaretesting.com/"
+                        },
+                        {
+                          "type": "skip",
+                          "description": "Blocked by the site's Cloudflare bot check (common for cloud/CI IP addresses). Not a product failure: the case runs normally from a regular network.",
+                          "location": {
+                            "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/support/botCheck.ts",
+                            "line": 35,
+                            "column": 14
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "264985d381f77363394a-b2246baf2fb3e089ec60",
+              "file": "03-account.spec.ts",
+              "line": 38,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04-cart.spec.ts",
+      "file": "04-cart.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Cart",
+          "file": "04-cart.spec.ts",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC11 Add a product to the cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "product = \"Claw Hammer\" (default); quantity = 1 (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2805,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open \"Claw Hammer\", set the quantity to 1 and click \"Add to cart\"",
+                          "duration": 2622
+                        },
+                        {
+                          "title": "The cart badge shows 1",
+                          "duration": 7
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:54.008Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "product = \"Claw Hammer\" (default); quantity = 1 (default)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5f513903b8063c1b134f-81348e9c1139cfaa1a01",
+              "file": "04-cart.spec.ts",
+              "line": 13,
+              "column": 7
+            },
+            {
+              "title": "TC12 Increase quantity in the cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "product = \"Claw Hammer\" (default); quantity = 3 (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4062,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Precondition: \"Claw Hammer\" x1 in the cart",
+                          "duration": 3079
+                        },
+                        {
+                          "title": "Change the quantity to 3",
+                          "duration": 358
+                        },
+                        {
+                          "title": "Line total = unit price x 3; cart total and badge are updated",
+                          "duration": 447
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:07:56.824Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "product = \"Claw Hammer\" (default); quantity = 3 (default)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5f513903b8063c1b134f-a87fdab5e8b66a81d855",
+              "file": "04-cart.spec.ts",
+              "line": 30,
+              "column": 7
+            },
+            {
+              "title": "TC13 Decrease quantity in the cart",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "product = \"Claw Hammer\" (default); from = 3 (default); to = 1 (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13151,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n\n    at ProductPage.addToCart (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts:63:71)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:66:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:61:5",
+                        "location": {
+                          "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts",
+                          "column": 71,
+                          "line": 63
+                        },
+                        "snippet": "   at ../src/pages/ProductPage.ts:63\n\n\u001b[0m \u001b[90m 61 |\u001b[39m   \u001b[36masync\u001b[39m addToCart()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n \u001b[90m 62 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maddToCartButton\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     \u001b[36mawait\u001b[39m expect(toast(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m,\u001b[39m \u001b[32m'Product added to shopping cart.'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m   }\n \u001b[90m 65 |\u001b[39m\n \u001b[90m 66 |\u001b[39m   \u001b[90m/**\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts",
+                            "column": 71,
+                            "line": 63
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n\n\n   at ../src/pages/ProductPage.ts:63\n\n  61 |   async addToCart(): Promise<void> {\n  62 |     await this.addToCartButton.click();\n> 63 |     await expect(toast(this.page, 'Product added to shopping cart.')).toBeVisible();\n     |                                                                       ^\n  64 |   }\n  65 |\n  66 |   /**\n    at ProductPage.addToCart (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts:63:71)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:66:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:61:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Precondition: \"Claw Hammer\" x3 in the cart",
+                          "duration": 12312,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n\n    at ProductPage.addToCart (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts:63:71)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:66:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:61:5",
+                            "location": {
+                              "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts",
+                              "column": 71,
+                              "line": 63
+                            },
+                            "snippet": "   at ../src/pages/ProductPage.ts:63\n\n\u001b[0m \u001b[90m 61 |\u001b[39m   \u001b[36masync\u001b[39m addToCart()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n \u001b[90m 62 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maddToCartButton\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     \u001b[36mawait\u001b[39m expect(toast(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m,\u001b[39m \u001b[32m'Product added to shopping cart.'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m   }\n \u001b[90m 65 |\u001b[39m\n \u001b[90m 66 |\u001b[39m   \u001b[90m/**\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:08:00.895Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "product = \"Claw Hammer\" (default); from = 3 (default); to = 1 (default)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC13-Decrease-quantity-in-the-cart-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC13-Decrease-quantity-in-the-cart-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC13-Decrease-quantity-in-the-cart-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC13-Decrease-quantity-in-the-cart-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts",
+                        "column": 71,
+                        "line": 63
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5f513903b8063c1b134f-9d12e61560faa8d06d3d",
+              "file": "04-cart.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "TC14 Remove products from the cart",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "first = \"Claw Hammer\" (default); second = \"Thor Hammer\" (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 30936,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input[data-test^=\"category-\"]').first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[data-test^=\"category-\"]').first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input[data-test^=\"category-\"]').first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[data-test^=\"category-\"]').first()\u001b[22m\n\n    at HomePage.verifyLoaded (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:71:48)\n    at HomePage.open (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:61:5)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:90:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:89:5",
+                        "location": {
+                          "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts",
+                          "column": 48,
+                          "line": 71
+                        },
+                        "snippet": "   at ../src/pages/HomePage.ts:71\n\n\u001b[0m \u001b[90m 69 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearchSubmit)\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n \u001b[90m 70 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msort)\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 71 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mcategoryFilters\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m25\u001b[39m_000 })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 72 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mproductCards\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m25\u001b[39m_000 })\u001b[33m;\u001b[39m\n \u001b[90m 73 |\u001b[39m   }\n \u001b[90m 74 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts",
+                            "column": 48,
+                            "line": 71
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input[data-test^=\"category-\"]').first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[data-test^=\"category-\"]').first()\u001b[22m\n\n\n   at ../src/pages/HomePage.ts:71\n\n  69 |     await expect(this.searchSubmit).toBeEnabled();\n  70 |     await expect(this.sort).toBeEnabled();\n> 71 |     await expect(this.categoryFilters.first()).toBeVisible({ timeout: 25_000 });\n     |                                                ^\n  72 |     await expect(this.productCards.first()).toBeVisible({ timeout: 25_000 });\n  73 |   }\n  74 |\n    at HomePage.verifyLoaded (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:71:48)\n    at HomePage.open (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:61:5)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:90:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:89:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Precondition: \"Claw Hammer\" and \"Thor Hammer\" in the cart",
+                          "duration": 30091,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input[data-test^=\"category-\"]').first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[data-test^=\"category-\"]').first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('input[data-test^=\"category-\"]').first()\nExpected: visible\nTimeout: 25000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 25000ms\u001b[22m\n\u001b[2m  - waiting for locator('input[data-test^=\"category-\"]').first()\u001b[22m\n\n    at HomePage.verifyLoaded (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:71:48)\n    at HomePage.open (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:61:5)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:90:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:89:5",
+                            "location": {
+                              "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts",
+                              "column": 48,
+                              "line": 71
+                            },
+                            "snippet": "   at ../src/pages/HomePage.ts:71\n\n\u001b[0m \u001b[90m 69 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearchSubmit)\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n \u001b[90m 70 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msort)\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 71 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mcategoryFilters\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m25\u001b[39m_000 })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 72 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mproductCards\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m25\u001b[39m_000 })\u001b[33m;\u001b[39m\n \u001b[90m 73 |\u001b[39m   }\n \u001b[90m 74 |\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:08:14.782Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "first = \"Claw Hammer\" (default); second = \"Thor Hammer\" (default)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC14-Remove-products-from-the-cart-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC14-Remove-products-from-the-cart-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC14-Remove-products-from-the-cart-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC14-Remove-products-from-the-cart-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts",
+                        "column": 48,
+                        "line": 71
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5f513903b8063c1b134f-8e1f506d25b7b5d621cf",
+              "file": "04-cart.spec.ts",
+              "line": 83,
+              "column": 7
+            },
+            {
+              "title": "TC18 Purchase quantity upper limit",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "test data",
+                      "description": "product = \"Claw Hammer\" (default)"
+                    },
+                    {
+                      "type": "slow",
+                      "location": {
+                        "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts",
+                        "line": 126,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 42230,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://practicesoftwaretesting.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://practicesoftwaretesting.com/\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at HomePage.open (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:60:21)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:133:18\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:132:5",
+                        "location": {
+                          "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts",
+                          "column": 21,
+                          "line": 60
+                        },
+                        "snippet": "   at ../src/pages/HomePage.ts:60\n\n\u001b[0m \u001b[90m 58 |\u001b[39m   \u001b[90m/** Direct navigation is only used to start a test; later steps use the UI. */\u001b[39m\n \u001b[90m 59 |\u001b[39m   \u001b[36masync\u001b[39m open()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 60 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m\u001b[33m,\u001b[39m { waitUntil\u001b[33m:\u001b[39m \u001b[32m'domcontentloaded'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 61 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mverifyLoaded()\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m   }\n \u001b[90m 63 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts",
+                            "column": 21,
+                            "line": 60
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://practicesoftwaretesting.com/\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n   at ../src/pages/HomePage.ts:60\n\n  58 |   /** Direct navigation is only used to start a test; later steps use the UI. */\n  59 |   async open(): Promise<void> {\n> 60 |     await this.page.goto('/', { waitUntil: 'domcontentloaded' });\n     |                     ^\n  61 |     await this.verifyLoaded();\n  62 |   }\n  63 |\n    at HomePage.open (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:60:21)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:133:18\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:132:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Precondition: \"Claw Hammer\" x1 in the cart",
+                          "duration": 30015,
+                          "error": {
+                            "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://practicesoftwaretesting.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+                            "stack": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://practicesoftwaretesting.com/\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at HomePage.open (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts:60:21)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:133:18\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts:132:5",
+                            "location": {
+                              "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts",
+                              "column": 21,
+                              "line": 60
+                            },
+                            "snippet": "   at ../src/pages/HomePage.ts:60\n\n\u001b[0m \u001b[90m 58 |\u001b[39m   \u001b[90m/** Direct navigation is only used to start a test; later steps use the UI. */\u001b[39m\n \u001b[90m 59 |\u001b[39m   \u001b[36masync\u001b[39m open()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 60 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m\u001b[33m,\u001b[39m { waitUntil\u001b[33m:\u001b[39m \u001b[32m'domcontentloaded'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 61 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mverifyLoaded()\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m   }\n \u001b[90m 63 |\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:08:46.666Z",
+                      "annotations": [
+                        {
+                          "type": "test data",
+                          "description": "product = \"Claw Hammer\" (default)"
+                        },
+                        {
+                          "type": "slow",
+                          "location": {
+                            "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/04-cart.spec.ts",
+                            "line": 126,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC18-Purchase-quantity-upper-limit-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC18-Purchase-quantity-upper-limit-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/04-cart-Cart-TC18-Purchase-quantity-upper-limit-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/HomePage.ts",
+                        "column": 21,
+                        "line": 60
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5f513903b8063c1b134f-e38916f11d463e29b1e6",
+              "file": "04-cart.spec.ts",
+              "line": 124,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05-checkout.spec.ts",
+      "file": "05-checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Checkout",
+          "file": "05-checkout.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC16 Complete checkout (Cash on Delivery)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "test account",
+                      "description": "Fallback to public demo account (last resort): register API returned HTTP 500: {\"message\":\"Something went wrong\"} (target: production)"
+                    },
+                    {
+                      "type": "test data",
+                      "description": "product = \"Claw Hammer\" (default); quantity = 1 (default)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15169,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n\n    at ProductPage.addToCart (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts:63:71)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/05-checkout.spec.ts:14:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/05-checkout.spec.ts:9:5",
+                        "location": {
+                          "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts",
+                          "column": 71,
+                          "line": 63
+                        },
+                        "snippet": "   at ../src/pages/ProductPage.ts:63\n\n\u001b[0m \u001b[90m 61 |\u001b[39m   \u001b[36masync\u001b[39m addToCart()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n \u001b[90m 62 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maddToCartButton\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     \u001b[36mawait\u001b[39m expect(toast(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m,\u001b[39m \u001b[32m'Product added to shopping cart.'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m   }\n \u001b[90m 65 |\u001b[39m\n \u001b[90m 66 |\u001b[39m   \u001b[90m/**\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts",
+                            "column": 71,
+                            "line": 63
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n\n\n   at ../src/pages/ProductPage.ts:63\n\n  61 |   async addToCart(): Promise<void> {\n  62 |     await this.addToCartButton.click();\n> 63 |     await expect(toast(this.page, 'Product added to shopping cart.')).toBeVisible();\n     |                                                                       ^\n  64 |   }\n  65 |\n  66 |   /**\n    at ProductPage.addToCart (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts:63:71)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/05-checkout.spec.ts:14:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/05-checkout.spec.ts:9:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "text": "[test account] Registration failed, using the public demo account customer2@practicesoftwaretesting.com: register API returned HTTP 500: {\"message\":\"Something went wrong\"} (target: production)\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Cart: \"Claw Hammer\" x1, proceed to checkout",
+                          "duration": 14482,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#toast-container').getByText('Product added to shopping cart.', { exact: true }).first()\u001b[22m\n\n    at ProductPage.addToCart (/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts:63:71)\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/05-checkout.spec.ts:14:7\n    at /home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/tests/05-checkout.spec.ts:9:5",
+                            "location": {
+                              "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts",
+                              "column": 71,
+                              "line": 63
+                            },
+                            "snippet": "   at ../src/pages/ProductPage.ts:63\n\n\u001b[0m \u001b[90m 61 |\u001b[39m   \u001b[36masync\u001b[39m addToCart()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n \u001b[90m 62 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maddToCartButton\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     \u001b[36mawait\u001b[39m expect(toast(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m,\u001b[39m \u001b[32m'Product added to shopping cart.'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m   }\n \u001b[90m 65 |\u001b[39m\n \u001b[90m 66 |\u001b[39m   \u001b[90m/**\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-23T02:09:29.414Z",
+                      "annotations": [
+                        {
+                          "type": "test account",
+                          "description": "Fallback to public demo account (last resort): register API returned HTTP 500: {\"message\":\"Something went wrong\"} (target: production)"
+                        },
+                        {
+                          "type": "test data",
+                          "description": "product = \"Claw Hammer\" (default); quantity = 1 (default)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/05-checkout-Checkout-TC16--5842d--checkout-Cash-on-Delivery--chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/05-checkout-Checkout-TC16--5842d--checkout-Cash-on-Delivery--chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/05-checkout-Checkout-TC16--5842d--checkout-Cash-on-Delivery--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/test-output/run/rounds/round-3/artifacts/05-checkout-Checkout-TC16--5842d--checkout-Cash-on-Delivery--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/playwright-e2e-dashboard/playwright-e2e-dashboard/src/pages/ProductPage.ts",
+                        "column": 71,
+                        "line": 63
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d86ddf78af31f4d55a78-37f7725a8ed6312a9deb",
+              "file": "05-checkout.spec.ts",
+              "line": 5,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-23T02:07:08.632Z",
+    "duration": 168332.907,
+    "expected": 13,
+    "skipped": 2,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}
